@@ -38,6 +38,13 @@ class Settings(BaseSettings):
         "http://127.0.0.1:8000"
     )
 
+    def __init__(self, **values):
+        super().__init__(**values)
+        self.pinecone_api_key = self.pinecone_api_key.strip()
+        self.groq_api_key = self.groq_api_key.strip()
+        self.tavily_api_key = self.tavily_api_key.strip()
+
+        
     model_config = SettingsConfigDict(
         env_file=".env",
         extra="ignore"
