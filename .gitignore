@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Medical chatbot secrets and local database
+.env
+medical_memory.db
+medical_memory.db-shm
+medical_memory.db-wal
+
+# Python environments
+.venv/
+.DS_Store
